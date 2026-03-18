@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>위고비 발표 랜딩페이지 애니메이션</title>
+    
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <style>
+        /* 기본적인 디자인 설정 */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Pretendard', sans-serif;
+            background-color: #f8f9fa;
+            color: #333;
+            overflow-x: hidden;
+        }
+
+        section {
+            height: 100vh; /* 한 화면을 가득 채우는 높이 */
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            border-bottom: 1px solid #eee;
+        }
+
+        .title { font-size: 3rem; font-weight: bold; margin-bottom: 20px; }
+        .description { font-size: 1.5rem; color: #666; }
+        
+        /* 스크롤 흐름도에 있던 이미지 박스 가상 구현 */
+        .image-box {
+            width: 80%;
+            max-width: 600px;
+            height: 300px;
+            background: #007bff;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 20px;
+            margin-top: 30px;
+            font-size: 1.2rem;
+        }
+
+        /* 강조 색상 */
+        .highlight { color: #007bff; }
+    </style>
+</head>
+<body>
+
+    <section>
+        <h1 class="title" data-aos="fade-down">WEGOBE Project</h1>
+        <p class="description" data-aos="fade-up" data-aos-delay="300">스크롤을 내려서 흐름을 확인하세요.</p>
+    </section>
+
+    <section style="background-color: #fff;">
+        <h2 class="title" data-aos="fade-right">01. 분석 및 기획</h2>
+        <p class="description" data-aos="fade-left" data-aos-delay="200">
+            구글 문서의 흐름도대로 <span class="highlight">순차적으로</span> 나타납니다.
+        </p>
+    </section>
+
+    <section>
+        <div class="image-box" data-aos="zoom-in" data-aos-duration="1000">
+            여기에 이미지가 들어갑니다
+        </div>
+        <h2 class="title" data-aos="fade-up" data-aos-delay="500" style="margin-top: 40px;">
+            02. 인터랙션 디자인
+        </h2>
+        <p class="description" data-aos="fade-up" data-aos-delay="700">
+            이미지가 커지면서 나타난 후 글자가 올라옵니다.
+        </p>
+    </section>
+
+    <section style="background-color: #333; color: white;">
+        <h2 class="title" data-aos="flip-left">Vercel 배포 완료</h2>
+        <p class="description" data-aos="fade-up" style="color: #ccc;">
+            이제 GitHub에 올리기만 하면 끝입니다!
+        </p>
+    </section>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // AOS 초기화 설정
+        AOS.init({
+            duration: 1000, // 애니메이션 속도 (1초)
+            once: false,    // 스크롤 올렸다 내릴 때마다 다시 실행 (true로 바꾸면 한 번만 실행됨)
+        });
+    </script>
+</body>
+</html>
